@@ -42,3 +42,4 @@ table{max-width:100%}
 @media(max-width:560px){.dgrid,.plist{grid-template-columns:repeat(2,minmax(0,1fr))}}
 pre,code{white-space:pre-wrap}
 .pc img.ri{background:#fff;padding:4px}
+.tbl-wrap table{width:100%}
