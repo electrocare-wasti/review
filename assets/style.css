@@ -120,7 +120,7 @@ img,svg,video,iframe{max-width:100%}
 h1,h2,h3,p,li,td,th,a,span,div{overflow-wrap:anywhere}
 .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 table{max-width:100%}
-.spec-table,table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.spec-table,table{display:table;width:100%}td,th{overflow-wrap:anywhere}.article,.tbl-wrap{overflow-x:auto}
 .dgrid,.plist{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:860px){.dgrid,.plist{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.dgrid,.plist{grid-template-columns:repeat(2,minmax(0,1fr))}}
