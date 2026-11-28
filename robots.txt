@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://electrocare-wasti.github.io/review/sitemap.xml
