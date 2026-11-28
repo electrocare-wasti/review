@@ -41,3 +41,4 @@ table{max-width:100%}
 @media(max-width:860px){.dgrid,.plist{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.dgrid,.plist{grid-template-columns:repeat(2,minmax(0,1fr))}}
 pre,code{white-space:pre-wrap}
+.pc img.ri{background:#fff;padding:4px}
